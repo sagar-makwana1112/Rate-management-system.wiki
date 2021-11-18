@@ -12,10 +12,13 @@ This application is the rate management system.
   
 ## Database configuration
 - Create Database in MySql and name is Test.
-- Update username and password for MySql database connection in application.properties file.
+- Update username and password for MySql database connection in the application.properties file.
 
 ## Log configuration
 - Change the path of the log file into the logback.xml file.
+
+## Circuit breaker (resilience4j)
+- Change required configuration in the application.properties for resilience4j (https://resilience4j.readme.io/docs)
 
 ## Login Details
 - In this application Basic authentication is implemented.
